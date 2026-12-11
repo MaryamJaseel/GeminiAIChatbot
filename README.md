@@ -40,19 +40,19 @@ GenAI/
 
 
 python -m venv venv
-```
 
-### 3. Activate the virtual environment
+
+### 2. Activate the virtual environment
 
 
 .\venv\Scripts\Activate.ps1
 
-### 4. Install dependencies
+### 3. Install dependencies
 
 pip install -r requirements.txt
 
 
-### 5. Configure the Gemini API key
+### 4. Configure the Gemini API key
 
 Obtain an API key from Google AI Studio
 
